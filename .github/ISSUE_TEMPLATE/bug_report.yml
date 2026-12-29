@@ -1,0 +1,65 @@
+name: Bug report
+description: Report a problem with RenderWatch
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please fill in as much detail as you can.
+        Do **not** use this form for security vulnerabilities; see the [security policy](https://github.com/loquetis/RenderWatch/security/policy).
+  - type: input
+    id: version
+    attributes:
+      label: RenderWatch version
+      description: Shown in the window footer, or run `python app.py --version`.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS / platform
+      description: Windows version and whether you ran RenderWatch.exe or python app.py.
+      placeholder: "Windows 11, RenderWatch.exe"
+    validations:
+      required: true
+  - type: input
+    id: comfyui
+    attributes:
+      label: ComfyUI version and URL
+      description: Optional. Default URL is http://127.0.0.1:8188.
+      placeholder: "ComfyUI 0.3.x at http://127.0.0.1:8188"
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do, in order?
+      placeholder: |
+        1. Start ComfyUI
+        2. Start RenderWatch
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and screenshots
+      description: Paste relevant lines from `%APPDATA%\RenderWatch\renderwatch.log`, or attach screenshots. Remove anything private.
+      render: shell
+    validations:
+      required: false

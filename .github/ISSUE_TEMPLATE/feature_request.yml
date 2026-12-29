@@ -1,0 +1,53 @@
+name: Feature request
+description: Suggest an idea for RenderWatch
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. Describe the problem and how you would like RenderWatch to help.
+  - type: input
+    id: version
+    attributes:
+      label: RenderWatch version
+      description: Optional. Shown in the window footer, or run `python app.py --version`.
+      placeholder: "1.0.0"
+    validations:
+      required: false
+  - type: input
+    id: os
+    attributes:
+      label: OS / platform
+      description: Optional. Windows version if the idea is platform-specific.
+      placeholder: "Windows 11"
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is missing or hard to do today?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How should RenderWatch behave?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches or workarounds you have tried.
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Screenshots, ComfyUI workflow notes, or anything else that helps.
+    validations:
+      required: false

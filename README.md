@@ -49,3 +49,8 @@ MIT License. See [LICENSE](LICENSE).
 
 ## Download
 Portable Windows build: https://www.coreydblackwell.com/apps/renderwatch/
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+
